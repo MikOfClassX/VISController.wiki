@@ -12,7 +12,7 @@ The app itself has been created with AppInventor® and uses the LBControl TCP/IP
 - Install the APK (it will require that you allow install from unknown sources in the device settings)
 - Open the VISController app
 
-![](media/VISController_setup.gif)
+![](https://github.com/MikOfClassX/VISController/raw/main/media/VISController_setup.gif)
 
 **NETWORK SETTINGS (VISController)**
 - Mandatory: the device must be connected to the same network of the LiveBoard workstation
