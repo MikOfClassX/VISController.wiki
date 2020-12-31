@@ -11,7 +11,9 @@ The app itself has been created with AppInventor® and uses the LBControl TCP/IP
 - Download the VISController apk https://github.com/MikOfClassX/VISController/raw/main/VISController.apk
 - Install the APK (it will require that you allow install from unknown sources in the device settings)
 - Open the VISController app
-	
+
+![](media/VISController_setup.gif)
+
 **NETWORK SETTINGS (VISController)**
 - Mandatory: the device must be connected to the same network of the LiveBoard workstation
 - Type "ipconfig" in cmd to get the IP address of the LiveBoard workstation (i.e. 192.168.1.12)
