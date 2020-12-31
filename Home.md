@@ -12,8 +12,6 @@ The app itself has been created with AppInventor® and uses the LBControl TCP/IP
 - Install the APK (it will require that you allow install from unknown sources in the device settings)
 - Open the VISController app
 
-![](https://github.com/MikOfClassX/VISController/raw/main/media/VISController_setup.gif)
-
 **NETWORK SETTINGS (VISController)**
 - Mandatory: the device must be connected to the same network of the LiveBoard workstation
 - Type "ipconfig" in cmd to get the IP address of the LiveBoard workstation (i.e. 192.168.1.12)
@@ -22,3 +20,4 @@ The app itself has been created with AppInventor® and uses the LBControl TCP/IP
 - Click VISController "connect" button and you'll get a green light if the connection with LiveBoard is working
 - Done. The VideoInputSwitcher is now under control of the VISController
 
+![](https://github.com/MikOfClassX/VISController/raw/main/media/VISController_setup.gif)
